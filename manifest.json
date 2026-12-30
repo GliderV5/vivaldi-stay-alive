@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Vivaldi Stay Alive",
+  "version": "1.2",
+  "description": "Keeps Vivaldi running after the last window is closed, and reopens on your rightmost pinned tab.",
+  "permissions": ["background"],
+  "background": { "service_worker": "service-worker.js" }
+}
