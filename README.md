@@ -25,3 +25,7 @@ A tiny extension that keeps Vivaldi running after you close its last window, so 
 ## Compatibility
 
 Tested with Vivaldi 8.3 on Linux (GNOME, Wayland). It should also work on Windows, but this hasn't been tested yet.
+
+## License
+
+[MIT](LICENSE)
